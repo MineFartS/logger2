@@ -4,9 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "logger2"
-version = "v2026.10.27"
 requires-python = ">=3.12"
 dependencies = []
+dynamic = ["version",]
 
 [tool.setuptools.packages.find]
 exclude = [ "wheelhouse*", "headers*",]
