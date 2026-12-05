@@ -1,14 +1,12 @@
-from pybind_setup_ext import cpp_ext, setup, update_submodule
+from advsetuptools import cpp_ext, setup, update_submodule, include_dirs
 
 update_submodule('headers', force=True, remote=True)
 
-kw = {
-    'include_dirs': ["headers"]
-}
+include_dirs.append('headers')
 
 setup(
 
-    cpp_ext("logger2/_log.cpp", **kw),
+    cpp_ext("logger2/_log.cpp"),
 
 )
 
