@@ -1,3 +1,4 @@
 /build
 /logger2.egg-info
 *.pdb
+**/__pycache__
