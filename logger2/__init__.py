@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Phil Hunt
+
 from logging import basicConfig
 from ._log import VERBOSE, HELP
 from functools import partial

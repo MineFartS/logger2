@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Phil Hunt
 """```
 VERB: 10
 INFO: 20
