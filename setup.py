@@ -2,7 +2,7 @@
 
 from advsetuptools import cpp_ext, setup, update_submodule, include_dirs
 
-update_submodule('headers', force=True, remote=True)
+update_submodule('headers', force=True)
 
 include_dirs.append('headers')
 
