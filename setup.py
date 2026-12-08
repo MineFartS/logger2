@@ -1,14 +1,14 @@
 # Copyright (c) 2026 Phil Hunt
 
-from advsetuptools import cpp_ext, setup, update_submodule, include_dirs
+from advsetuptools import cpp_ext, cpp_lib, setup, update_submodule
 
 update_submodule('headers', force=True)
 
-include_dirs.append('headers')
+headers = cpp_lib("headers/hook.py")
 
 setup(
 
-    cpp_ext("logger2/_log.cpp"),
+    cpp_ext("logger2/_log.cpp", headers),
 
 )
 

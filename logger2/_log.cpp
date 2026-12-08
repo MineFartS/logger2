@@ -1,6 +1,6 @@
 // Copyright (c) 2026 Phil Hunt
 
-#include <pybind11/pybind11.h>
+#include <pybind20/pybind20.h>
 
 #include "remap.h"
 
